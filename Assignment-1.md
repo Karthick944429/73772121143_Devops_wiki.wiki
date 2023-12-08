@@ -1,8 +1,8 @@
 # Q1: Virtualization 
 ## Download and install Virtual Box 
 ## Download the Ubuntu VM from osboxes.org (https://www.osboxes.org/) 2M
-    a.	Image: Ubuntu 23.10 Mantic Minotaur
-    b.	Type: VirtualBox (VDI) 64bit
+    a.Image: Ubuntu 23.10 Mantic Minotaur
+    b.Type: VirtualBox (VDI) 64bit
 ## Import the Ubuntu VM in the virtual box by creating a new VM
 ![image](https://github.com/Karthick944429/73772121143_Devops_wiki/assets/142088382/34c7348e-4818-4e5e-95b9-13087ff719a3)
 ## Take the screenshot of the login screen of the Ubuntu OS
@@ -14,11 +14,11 @@
 ![Screenshot (62)](https://github.com/Karthick944429/73772121143_Devops_wiki/assets/142088382/ec6d3d21-c130-481c-a9cd-1acd89219c0c)
 ## Create a remote repo in Github account with the name as register_number. 
 ## Create a file with in the format register_number.txt: 
-    a.	Name:
-    b.	Department:
-    c.	Year:
-    d.	Register Number:
-    e.	Area of Interest:
+    a.Name:
+    b.Department:
+    c.Year:
+    d.Register Number:
+    e.Area of Interest:
 ![image](https://github.com/Karthick944429/73772121143_Devops_wiki/assets/142088382/5ab2e968-4962-435c-9247-d93e65be4929)
 ## Add the file to the staging area
 ## Commit the file to the repo
@@ -36,11 +36,11 @@
 ## Create a basic react app 
 ![image](https://github.com/Karthick944429/73772121143_Devops_wiki/assets/142088382/22e7e032-0583-42ef-9f8b-cecc140a122a)
 ## Edit the app to display the below mentioned details: 2M
-    a.	Name:
-    b.	Department:
-    c.	Year:
-    d.	Register Number:
-    e.	Area of Interest:
+    a.Name:
+    b.Department:
+    c.Year:
+    d.Register Number:
+    e.Area of Interest:
 ![Screenshot (63)](https://github.com/Karthick944429/73772121143_Devops_wiki/assets/142088382/db707d46-4dbe-443f-9292-ec8c86f4241f)
 ## Test the app locally and take the screenshot
 ![image](https://github.com/Karthick944429/73772121143_Devops_wiki/assets/142088382/42f1e93e-6f0a-4f34-9ab6-ab6826b185d7)
