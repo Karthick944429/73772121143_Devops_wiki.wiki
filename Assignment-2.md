@@ -2,11 +2,11 @@
 ## 1.	Download and install Ansible in the Ubuntu 
 ![Screenshot (70)](https://github.com/Karthick944429/73772121143_Devops_wiki/assets/142088382/a718d274-4f09-4712-8d19-c4c46cd3e53e)
 ## 2.	Write a playbook to perform the below mentioned things: 
-a.	Create a file named Registration_Number.txt 
+     a.	Create a file named Registration_Number.txt 
 ![Screenshot (72)](https://github.com/Karthick944429/73772121143_Devops_wiki/assets/142088382/f0276386-0ac4-4a2b-b065-98e218619a79)
-b.	Create a file named Registration_Number
+     b.	Create a file named Registration_Number
 ![Screenshot (73)](https://github.com/Karthick944429/73772121143_Devops_wiki/assets/142088382/161fd836-d6f5-4e87-be41-87c0f8b4813a)
-c.	Install the package called tree
+     c.	Install the package called tree
 ![Screenshot 2023-12-09 211102](https://github.com/Karthick944429/73772121143_Devops_wiki/assets/142088382/aa54a17c-42a4-4098-832d-fc931d62dd17)
 ## 3.	Commit the Ansible playbook to GitHub repo 
 ![Screenshot 2023-12-09 211112](https://github.com/Karthick944429/73772121143_Devops_wiki/assets/142088382/6b3ffbe1-4571-4dd3-b117-81e2fc9714a9)
@@ -16,10 +16,10 @@ c.	Install the package called tree
 ## 2.	Create an account in DockerHub with the personal email ID 
 ![Screenshot (65)](https://github.com/Karthick944429/73772121143_Devops_wiki/assets/142088382/4e400440-35ae-4dbd-a651-1ecb4660bed6)
 ## 3.	Do the following things in the Docker: 
-a.	Pull the image called alpine
-b.	Tag the alpine image with your register_number
+     a.	Pull the image called alpine
+     b.	Tag the alpine image with your register_number
 ![Screenshot (68)](https://github.com/Karthick944429/73772121143_Devops_wiki/assets/142088382/d360722b-66b2-4c65-a277-c4632523a448)
-c.	Push the new image to the dockerhub
+     c.	Push the new image to the dockerhub
 ![Screenshot (69)](https://github.com/Karthick944429/73772121143_Devops_wiki/assets/142088382/24a33c0f-812b-4a11-8ea4-2606ea00059c)
 # Prometheus 
 ## 1.	Download and install Prometheus in the Ubuntu VM 
